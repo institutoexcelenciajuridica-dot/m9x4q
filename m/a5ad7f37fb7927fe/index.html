@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="iej-material" content="a5ad7f37fb7927fe">
+<meta property="og:title" content="Material do Instituto Excelência Jurídica">
+<meta property="og:site_name" content="Instituto Excelência Jurídica">
+<title>Material do Instituto Excelência Jurídica</title>
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #f4f2ee; color: #1d1d1b; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI",
+  Roboto, Arial, sans-serif; }
+header { background: #0f2a43; color: #fff; padding: 14px 20px; font-size: 14px; letter-spacing: .04em; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 18px 40px; background: #fff; }
+h1 { font-size: 1.45em; line-height: 1.3; margin: .2em 0 .8em; }
+h2 { font-size: 1.2em; margin-top: 1.6em; } h3 { font-size: 1.05em; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .92em; }
+td, th { border: 1px solid #d6d2ca; padding: 6px 8px; vertical-align: top; }
+.baixar { display: block; margin: 0 0 22px; padding: 13px 16px; background: #0f2a43; color: #fff; text-align: center;
+  border-radius: 8px; text-decoration: none; font-weight: 600; }
+.pagina-pdf { display: block; margin: 0 auto 14px; border: 1px solid #e3dfd8; }
+footer { max-width: 760px; margin: 0 auto; padding: 16px 18px 30px; font-size: 13px; color: #6b675f; }
+footer a { color: #6b675f; }
+</style>
+</head>
+<body>
+<header>INSTITUTO EXCELÊNCIA JURÍDICA</header>
+<main>
+<a class="baixar" href="material.docx" download>Baixar o arquivo (Word)</a>
+<p><strong>MATERIAL GRATUITO PARA ADVOGADOS</strong></p>
+<p>Relatório do caso</p>
+<p>Por que a conversa longa faz o Claude inventar jurisprudência, e como
+recomeçar sem perder o que já foi decidido</p>
+<p>Quanto mais tempo a conversa dura, mais o Claude erra. E no Direito o
+erro tem cara conhecida: o acórdão que ninguém encontra, o artigo de lei
+que não diz o que a peça afirma, a tese teratológica, o pedido
+juridicamente impossível. Quem assina é você.</p>
+<p>A saída é a mesma que se usa no processo quando o caso muda de mãos:
+um relatório. Antes de limpar a conversa, você pede ao Claude a síntese
+do que importa, confere, e recomeça numa conversa nova só com ela. Este
+material traz o prompt do relatório, três versões para o trabalho
+jurídico, o prompt de retomada e os cuidados de sigilo.</p>
+<p>1. Por que a conversa longa piora</p>
+<p>Tudo o que entrou na conversa continua lá: a primeira versão da
+inicial, a tese que você descartou, o artigo citado errado que você
+mandou corrigir, o trecho de outro processo colado por engano. O modelo
+relê esse acúmulo a cada resposta, e nem tudo nele ainda vale.</p>
+<p>Não é impressão de usuário. Em julho de 2025, a Chroma publicou o
+estudo “Context Rot”, que testou 18 modelos de linguagem, entre eles
+modelos do Claude, e concluiu que o desempenho cai de forma consistente
+à medida que o texto de entrada cresce. O estudo registra ainda que
+basta uma única informação parecida com a certa, mas errada, para piorar
+o resultado.</p>
+<p>No processo, essa “informação parecida, mas errada” é a ementa de
+outro caso, a súmula cancelada, a tese que você abandonou na segunda
+hora. Misturadas ao resto, elas voltam no parágrafo final da peça com a
+mesma segurança das informações certas.</p>
+<p>2. Sinais de que é hora de pedir o relatório</p>
+<p>Troque de conversa quando perceber um destes sinais. Um só já
+basta.</p>
+<p>1. Aparece julgado, súmula ou artigo que você não consegue achar na
+fonte oficial.</p>
+<p>2. A peça começa a sustentar tese teratológica ou a formular pedido
+juridicamente impossível.</p>
+<p>3. O Claude volta a usar uma tese, um pedido ou um fundamento que
+vocês já tinham descartado.</p>
+<p>4. Uma correção que você fez (data, valor, número do processo, nome
+da parte) some e o erro antigo volta.</p>
+<p>5. As respostas ficam genéricas e deixam de usar os fatos do seu
+caso.</p>
+<p>6. No Claude Code, o comando /context mostra a janela de contexto
+quase cheia.</p>
+<p>3. Relatório, limpeza e retomada</p>
+<p>Passo 1, pedir o relatório. Na conversa longa, cole o Prompt 1 (ou
+uma das versões da seção 5). O Claude escreve o relatório do caso.</p>
+<p>Passo 2, conferir o relatório. Leia como leria a minuta de um
+estagiário antes de assinar. Confira prazo, número do processo, nome das
+partes, tese escolhida e toda citação. O que estiver errado, corrija à
+mão no próprio relatório. Esse é o passo que o resumo automático não
+tem: quem decide o que fica é você.</p>
+<p>Passo 3, limpar. No Claude Code, digite /clear, que começa uma
+conversa nova com o contexto vazio (a anterior pode ser retomada depois
+com /resume). No aplicativo ou no site, abra uma conversa nova.</p>
+<p>Passo 4, retomar. Na conversa nova, cole o Prompt 2 com o relatório.
+Peça o resumo de três linhas antes de deixar o Claude continuar.</p>
+<p>4. Prompt 1: o relatório do caso</p>
+<p>Copie tudo o que está dentro da caixa e cole no fim da conversa
+longa.</p>
+<p>PROMPT 1 · RELATÓRIO DO CASO</p>
+<p>Vamos encerrar esta conversa e continuar em outra, do zero. Antes,
+prepare o RELATÓRIO DO CASO, como o relatório que abre uma sentença ou a
+síntese do processo que um advogado deixa para o colega que vai assumir
+o caso amanhã: só o que importa para decidir o próximo passo.</p>
+<p>Quem vai ler o relatório não viu nada desta conversa. Escreva só o
+que essa pessoa precisa para seguir sem me perguntar de novo. Nada de
+&quot;como conversamos&quot; ou &quot;aquela versão&quot;: diga qual, com nome, número e
+data.</p>
+<p>Use exatamente estas partes:</p>
+<p>RELATÓRIO DO CASO · [nome curto do trabalho] · [data de hoje]</p>
+<p>1. O trabalho em uma frase</p>
+<p>Que peça, parecer, análise ou automação estamos fazendo, para qual
+fase do processo ou rotina do escritório, e qual é o prazo, se
+houver.</p>
+<p>2. Decisões tomadas (não rediscutir)</p>
+<p>Teses, pedidos, estrutura e estilo que escolhemos, cada um com o
+motivo em uma linha.</p>
+<p>3. Caminhos descartados (não voltar)</p>
+<p>O que tentamos e abandonamos, e por quê. Inclua teses fracas,
+fundamentos que não se aplicam ao caso e formatos que eu recusei.</p>
+<p>4. Onde paramos</p>
+<p>O que já está pronto e aprovado por mim (com o nome do arquivo ou o
+título do trecho), o que ficou pela metade e em que ponto exato.</p>
+<p>5. Citações</p>
+<p>Separe em duas listas: as que eu conferi na fonte oficial, com o
+link, e as que ainda precisam ser conferidas. Não invente número de
+processo, súmula ou artigo; na dúvida, escreva [CONFERIR].</p>
+<p>6. Minhas preferências</p>
+<p>Regras de redação e de formato que eu pedi nesta conversa.</p>
+<p>7. Próximo ato</p>
+<p>A primeira coisa que a próxima conversa deve fazer, em uma frase.</p>
+<p>Regras do relatório: no máximo uma página; corte tudo que não muda a
+próxima decisão; troque nomes de clientes por papéis (autor, réu,
+cliente) sempre que o nome não for necessário; marque [CONFERIR] em
+qualquer dado de que você não tenha certeza.</p>
+<p>Se você puder gravar arquivos, salve como RELATORIO-DO-CASO.md na
+pasta do trabalho. Se não puder, mostre o relatório inteiro aqui.</p>
+<p>5. Três versões para o trabalho jurídico</p>
+<p>Acrescente ao fim do Prompt 1 o bloco da situação em que você
+está.</p>
+<p>A. Petição ou recurso em redação</p>
+<p>BLOCO A · PEÇA EM REDAÇÃO</p>
+<p>Esta é uma peça processual em construção. Na parte 1, informe a peça,
+o juízo ou tribunal, a fase do processo e o prazo fatal, se eu o
+mencionei. Na parte 4, liste os tópicos da peça na ordem atual e marque
+cada um como aprovado, em revisão ou não escrito. Na parte 2, registre
+os pedidos exatamente como ficaram redigidos.</p>
+<p>B. Leitura e análise de autos extensos</p>
+<p>BLOCO B · ANÁLISE DE AUTOS</p>
+<p>Esta é a análise de autos de processo. Na parte 4, informe até qual
+documento ou página dos autos a leitura foi feita e o que falta ler.
+Acrescente a parte 8, &quot;Fatos e provas&quot;, com os fatos já extraídos, cada
+um com a página ou o documento de onde saiu, e separe o que é
+incontroverso do que é controvertido.</p>
+<p>C. Rotina automatizada do escritório</p>
+<p>BLOCO C · AUTOMAÇÃO</p>
+<p>Esta é uma automação do escritório no Claude Code. Na parte 4, liste
+os arquivos criados ou alterados, com uma linha sobre cada um, e os
+comandos para rodar e testar. Na parte 3, registre os erros que
+apareceram e como foram resolvidos ou contornados. Acrescente a parte 8,
+&quot;Como conferir&quot;, com o teste que prova que a automação funciona.</p>
+<p>6. Prompt 2: a retomada</p>
+<p>Na conversa nova, cole o texto abaixo e, logo depois, o relatório
+conferido.</p>
+<p>PROMPT 2 · RETOMADA</p>
+<p>Estou retomando um trabalho a partir do relatório do caso abaixo.
+Leia o relatório inteiro antes de qualquer coisa.</p>
+<p>Depois, responda só isto, em três linhas: o trabalho, onde paramos e
+o próximo ato.</p>
+<p>Não comece o próximo ato antes do meu ok. Durante todo o trabalho,
+respeite as decisões da parte 2, não volte aos caminhos da parte 3 e
+trate como não conferida toda citação marcada [CONFERIR].</p>
+<p>[cole aqui o relatório do caso]</p>
+<p>No Claude Code, se o relatório foi salvo como arquivo, basta escrever
+no início do Prompt 2: “Leia o @RELATORIO-DO-CASO.md”.</p>
+<p>Se o resumo de três linhas vier errado, o relatório está fraco.
+Corrija o relatório, e não a conversa: é ele que vai valer daqui em
+diante.</p>
+<p>7. Antes de usar o relatório, confira</p>
+<p>1. O número do processo, o juízo e o nome das partes batem com os
+autos?</p>
+<p>2. O prazo fatal está certo e contado pela regra do rito?</p>
+<p>3. A tese da parte 2 é mesmo a escolhida, e não a que vocês
+descartaram?</p>
+<p>4. Toda citação da lista “conferidas” tem link da fonte oficial que
+você abriu?</p>
+<p>5. Saiu do relatório todo dado de cliente que não é necessário para o
+próximo ato?</p>
+<p>8. Sigilo</p>
+<p>O relatório concentra o caso numa página só, e por isso pede mais
+cuidado do que a conversa. Use-o apenas na mesma ferramenta e na mesma
+conta que o escritório já usa para aquele trabalho. Prefira papéis
+(autor, réu, cliente, testemunha 1) a nomes, CPF e endereço, que quase
+nunca mudam o próximo ato. Se salvar o relatório em arquivo, guarde-o na
+pasta do processo, não numa pasta compartilhada.</p>
+<p>9. E o /compact?</p>
+<p>O /compact do Claude Code libera espaço resumindo a conversa até ali,
+e o próprio Claude Code faz isso sozinho quando a janela de contexto se
+aproxima do limite. Funciona bem para continuar a mesma tarefa. A
+diferença é quem escolhe o que fica: no resumo automático, a escolha é
+da máquina; no relatório, é sua, e você confere antes.</p>
+<p>Se quiser ficar na mesma conversa, oriente o resumo, por exemplo:
+/compact mantenha a tese escolhida, os pedidos e o prazo; descarte as
+versões antigas da peça. Para mudar de tarefa, a documentação do Claude
+Code recomenda o /clear.</p>
+<p>10. Para quem usa o Claude Code: o comando /relatorio</p>
+<p>Dá para transformar o Prompt 1 num comando seu, que vale em todos os
+projetos do seu computador. Cole no Claude Code o pedido abaixo, uma vez
+só, com o Prompt 1 logo embaixo.</p>
+<p>PEDIDO PARA CRIAR O COMANDO</p>
+<p>Crie uma skill pessoal chamada relatorio, no arquivo SKILL.md da
+pasta de skills pessoais (~/.claude/skills/relatorio). No cabeçalho, use
+name: relatorio, uma description curta e disable-model-invocation: true,
+para que ela só rode quando eu digitar /relatorio. No corpo, use
+exatamente o texto abaixo, sem mudar nada.</p>
+<p>[cole aqui o texto inteiro do Prompt 1]</p>
+<p>A opção disable-model-invocation impede o Claude de acionar a skill
+por conta própria. Depois, na próxima conversa longa, o caminho é curto:
+/relatorio, conferência, /clear e Prompt 2.</p>
+<p>Fontes conferidas em 08/12/2026</p>
+<p>Chroma, “Context Rot: How Increasing Input Tokens Impacts LLM
+Performance”, publicado em 14/07/2025 no site da Chroma (seção
+Research).</p>
+<p>Documentação oficial do Claude Code, páginas “Commands” (/clear,
+/compact, /context e /resume), “Context window” (compactação e quando
+usar o /clear) e “Skills” (criação de comandos próprios).</p>
+<p>Instituto Excelência Jurídica · material educativo e gratuito. Pode
+compartilhar com colegas, sem alterar o texto e citando a origem. Não
+substitui a conferência do advogado em cada caso.</p>
+</main>
+<footer>Material enviado a quem pediu no Instagram do Instituto.
+<a href="https://institutoexcelencia.com.br/politica-de-privacidade">Política de privacidade</a></footer>
+</body>
+</html>
